@@ -1,6 +1,19 @@
 # Birthday Wishes Portal
 
-A beautiful, interactive birthday wishes board built with React, TypeScript, Vite, Tailwind CSS, and **DynamoDB**.
+A beautiful, interactive birthday wishes board built with React, TypeScript, Vite, Tailwind CSS, and AWS services.
+
+## AWS Architecture
+
+This project uses the following AWS services:
+
+- **S3**: Hosts the frontend static site
+- **CloudFront**: Delivers the frontend globally with HTTPS and caching
+- **API Gateway**: Provides REST API endpoints for the backend
+- **Lambda**: Runs the backend logic (Express app) serverlessly
+- **DynamoDB**: Stores all birthday wishes
+- **IAM**: Manages secure access between services
+
+All infrastructure is serverless and scalable.
 
 ## Features
 
@@ -23,10 +36,11 @@ A beautiful, interactive birthday wishes board built with React, TypeScript, Vit
 - Canvas Confetti
 
 **Backend:**
-- Express.js (REST API)
-- **AWS DynamoDB** (database)
-- TypeScript
-- AWS SDK v3
+- Express.js (REST API, deployed on Lambda)
+- AWS DynamoDB (database)
+- AWS Lambda (serverless compute)
+- AWS API Gateway (REST endpoints)
+- AWS IAM (permissions)
 
 ## Prerequisites
 
@@ -191,4 +205,4 @@ MIT
 
 ## Credits
 
-Built with ❤️ using React, TypeScript, and DynamoDB
+Built with ❤️ using React, TypeScript, and AWS (CloudFront, S3, Lambda, API Gateway, DynamoDB, IAM)
